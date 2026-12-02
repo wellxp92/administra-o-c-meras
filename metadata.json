@@ -1,0 +1,6 @@
+{
+  "name": "VigiaResidencial",
+  "description": "Dashboard de controle de pagamentos das câmeras de segurança do residencial, relatórios mensais de inadimplência e custos, e cobrança automática via WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
